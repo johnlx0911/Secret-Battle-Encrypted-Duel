@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>🔒 Secret Battle — Encrypted Duel | Powered by Arcium</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <h1>🔒 Secret Battle: The Encrypted Duel</h1>
+    <p>
+      Compute a fair result without revealing secrets — powered by
+      <b>Arcium MPC</b>
+    </p>
+
+    <div class="input-container">
+      <input id="p1" type="number" min="1" max="100" placeholder="Player 1 (secret)" />
+      <input id="p2" type="number" min="1" max="100" placeholder="Player 2 (secret)" />
+    </div>
+
+    <button id="battleBtn">Start Encrypted Battle</button>
+
+    <h2 id="result"></h2>
+
+    <div id="logBox"></div>
+    <div id="solanaTxBox"></div>
+
+    <div class="nodes">
+      <div class="node" id="nodeA">Node A</div>
+      <div class="node" id="nodeB">Node B</div>
+      <div class="node" id="nodeC">Node C</div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
